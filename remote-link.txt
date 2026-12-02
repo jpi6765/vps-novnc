@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://heart-rest-angel-respond.trycloudflare.com/vnc.html
+URL       : https://linear-jam-sally-websites.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-01 09:15:15
+Created   : 2026-12-02 07:32:33
 =======================================================
